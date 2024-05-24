@@ -56,6 +56,23 @@ Nessa página os usuários terão uma lista de ONG's que atuam no litoral paulis
 
 ## Rotas
 ![Texto do seu parágrafo (2)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/c3b2ecc5-06f8-49f6-bd37-a067cec8035f)
+ 
+<br>
+Parâmetros do container:
+* BorderRadius;
+* Color;
+* TextAlign.
+
+Parâmetros Image:
+* BoxDecoration;
+* Border.
+
+Parâmetros Text:
+* TextAlign;
+* TextDecoration.
+***
+Esta página mostrará referências de como chegar ao destino com mais facilidade. Terá um container com texto e uma imagem ao lado para cada praia.
+
 
 ## Sobre
 ![Texto do seu parágrafo (3)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/be61a342-071c-49b2-bb67-530dbc7f399e)
@@ -65,8 +82,9 @@ Parâmetros do container:
 * BorderRadius;
 * Color;
 * TextAlign.
-
 ***
+Nesta página terá um container com um texto explicando um pouco sobre a nossa organização e apresentando nossos objetivos com a aplicação.
+
 
 
 
