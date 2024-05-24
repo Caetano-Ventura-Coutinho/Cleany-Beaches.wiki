@@ -58,6 +58,7 @@ Nessa página os usuários terão uma lista de ONG's que atuam no litoral paulis
 ![Texto do seu parágrafo (2)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/c3b2ecc5-06f8-49f6-bd37-a067cec8035f)
  
 <br>
+
 Parâmetros do container:
 * BorderRadius;
 * Color;
