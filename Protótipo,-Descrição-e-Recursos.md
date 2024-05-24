@@ -1,5 +1,19 @@
+## Mapa de Navegação
+Nossa bottomNavigationBar está responsável por transacionar as páginas do nosso aplicativo, como mostra o mapa abaixo.
+<br>
+<br>
+![Texto do seu parágrafo](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/6f3f483c-bb85-497d-8393-c9e11c18be6a)
+
+***
+
+Os nossos TextButton.Icon na Homepage estão também responsáveis pela troca de páginas.
+
+![Texto do seu parágrafo (1)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/2d079353-ae60-4ba5-b58e-148203e300a3)
+
+
 ## Homepage
-![Texto do seu parágrafo](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/02b3dbef-0355-4de2-8f35-db35ee1cfe09)
+![Homepage](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/a337faef-7aed-45ac-af38-374549ccece8)
+
 <br>
 Utilizaremos o Scaffold como widget de layout de padrão.
 <br>
@@ -25,9 +39,10 @@ Parâmetros Image:
 
 <br>
  
-Parâmetros BottomAppBar:
-* FloatingActionButton;
-* Color;
+Parâmetros BottomNavigationbar:
+* Icon;
+* Label;
+* BackrgoundColor;
 * Container.
 
 <br>
@@ -45,7 +60,7 @@ Os _TextButton.Icon_ com o ícone de GPS leva para as páginas de rotas da praia
 
 
 ## ONG's
-![Texto do seu parágrafo (1)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/9aa6e7fa-091b-4f31-b679-23520b58ddf9)
+![ONGs](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/45edcacf-96a2-4527-b1be-c7be035940c3)
 <br>
 Parâmetros do Stack:
 * Child: Container;
@@ -55,8 +70,8 @@ Nessa página os usuários terão uma lista de ONG's que atuam no litoral paulis
 <br>
 
 ## Rotas
-![Texto do seu parágrafo (2)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/c3b2ecc5-06f8-49f6-bd37-a067cec8035f)
- 
+![Rotas](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/49f6c4b0-2939-4727-840c-e1138f6c1974)
+
 <br>
 
 Parâmetros do container:
@@ -76,8 +91,7 @@ Esta página mostrará referências de como chegar ao destino com mais facilidad
 
 
 ## Sobre
-![Texto do seu parágrafo (3)](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/be61a342-071c-49b2-bb67-530dbc7f399e)
-<br>
+![Sobre](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/56219b51-a1f1-4451-80c4-cc2aa834fe09)
 <br>
 Parâmetros do container:
 * BorderRadius;
