@@ -1,1 +1,1 @@
-Welcome to the Cleany-Beaches wiki!
+Bem-vindo(a) a Cleany-Beaches wiki!
