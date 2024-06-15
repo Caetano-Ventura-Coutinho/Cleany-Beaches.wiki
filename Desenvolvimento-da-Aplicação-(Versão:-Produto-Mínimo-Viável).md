@@ -65,7 +65,10 @@ Demonstração do widget _Container_:
 <br>
 Demonstração da navegação:
 <br>
-https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/796619fe-12be-4b66-8c33-26a4368cedbe
+
+
+
+https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/1c17175d-f553-499a-a1df-b22c0c48e39d
 
 
 
