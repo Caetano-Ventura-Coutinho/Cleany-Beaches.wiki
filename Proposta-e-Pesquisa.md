@@ -7,8 +7,12 @@ O descarte incorreto de lixo nas praias, gera não somente, um espaço imprópri
 
 Com o nosso aplicativo incentivando e oferecendo o apoio a limpeza das praias, podemos conscientizar a população e ajudar ainda mais nessa causa importante do planeta.
 
+Além do combate à poluição marítima de forma direta e prática, essas limpezas também acabam promovendo mudanças socioculturais e econômicas dentro de sua comunidade. Essas iniciativas impactam diretamente a reformulação de leis e regulamentos nos níveis municipais, estaduais e até federais. A busca por soluções para a coleta e o destino do lixo apoia os centros de reciclagem e pode criar uma nova fonte de renda para a comunidade. 
+
+
 _fontes: 
 https://g1.globo.com/meio-ambiente/noticia/2022/02/08/poluicao-plastica-afeta-88-das-especies-marinhas-diz-wwf.ghtml
 https://ambientes.ambientebrasil.com.br/agua/artigos_agua_salgada/poluicao_nos_mares.html_
+https://voiceoftheoceans.com/a-importancia-das-limpezas-de-praia
 
 
