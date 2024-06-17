@@ -12,15 +12,16 @@ Os nossos TextButton.Icon na Homepage estão também responsáveis pela troca de
 
 
 ## Homepage
-![Homepage](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/a337faef-7aed-45ac-af38-374549ccece8)
+![prototipo_home](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/a5a7d4c4-31d6-48d8-988e-4bb84a8757b2)
+
 
 <br>
 Utilizaremos o Scaffold como widget de layout de padrão.
 <br>
 <br>
-Parâmetros da AppBar:
-* Title;
-* Action.
+
+Parâmetros AppBar:
+* Text
 
 <br>
 
@@ -33,17 +34,27 @@ Parâmetros TextButton.Icon:
 
 <br>
 
-Parâmetros Image:
+Parâmetros Image.asset:
 * BoxDecoration;
 * Border.
 
 <br>
- 
+Parâmetro Container:
+* Row;
+* Column.
+
+O container ficará assim:
+<br>
+
+![container_home](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/a98c3796-4578-4e53-90be-497b361bcdc4)
+
+<br> 
 Parâmetros BottomNavigationbar:
 * Icon;
 * Label;
 * BackrgoundColor;
-* Container.
+* Container;
+* Destination.
 
 <br>
  
@@ -54,13 +65,15 @@ Parâmetros Text:
 ***
 Essa tela é a de início para o usuário, ele poderá ver as nossas praias recomendadas e poderá clicar em botões para leva-los em outras páginas do aplicativo.
 <br>
-Os botões na _BottomAppBar_ leva para cada página indicada pelo nome.
+Os _Destinations_ na _BottomAppBar_ leva para cada página indicada pelo nome.
 <br>
 Os _TextButton.Icon_ com o ícone de GPS leva para as páginas de rotas da praia. Já com o outro botão escrito ONG's, vai levar o usuário para a página de ONG's. 
 
 
 ## ONG's
-![ONGs](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/45edcacf-96a2-4527-b1be-c7be035940c3)
+![prototipo_ongs](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/05e998af-f6aa-4a86-99ec-d8554bfe90b8)
+
+
 <br>
 Parâmetros do Stack:
 * Child: Container;
@@ -70,14 +83,24 @@ Nessa página os usuários terão uma lista de ONG's que atuam no litoral paulis
 <br>
 
 ## Rotas
-![Rotas](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/49f6c4b0-2939-4727-840c-e1138f6c1974)
+![prototipo_rotas](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/7afefbc7-ef23-4fba-9226-1bc0545dde6a)
+
 
 <br>
 
 Parâmetros do container:
 * BorderRadius;
 * Color;
-* TextAlign.
+* TextAlign;
+* Row;
+* Column.
+
+O container ficará assim:
+<br>
+
+![container_rotas](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/f6513b70-2a20-4401-92e8-128dce92920c)
+
+<br>
 
 Parâmetros Image:
 * BoxDecoration;
@@ -91,7 +114,9 @@ Esta página mostrará referências de como chegar ao destino com mais facilidad
 
 
 ## Sobre
-![Sobre](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/56219b51-a1f1-4451-80c4-cc2aa834fe09)
+![prototipo_sobre](https://github.com/Caetano-Ventura-Coutinho/Cleany-Beaches/assets/150251015/34fb506e-97d0-4460-909b-cb9caca358e0)
+
+
 <br>
 Parâmetros do container:
 * BorderRadius;
