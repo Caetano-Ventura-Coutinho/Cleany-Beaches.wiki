@@ -1,3 +1,8 @@
+# DIAGRAMA DE CLASSES 
+
+![image](https://github.com/user-attachments/assets/a54a669f-afdc-45c8-ad78-a4b9a1f9d026)
+
+
 # ALTERAÇÕES
 ## Main.dart
 
