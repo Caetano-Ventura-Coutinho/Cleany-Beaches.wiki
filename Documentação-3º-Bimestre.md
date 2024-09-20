@@ -838,6 +838,8 @@ const List<ONG> ongs = [
       },
     );
   }
+};
+
 </code>
 
 # VÍDEO DO PROJETO 
